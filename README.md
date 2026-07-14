@@ -11,10 +11,7 @@
 
 ## 📊 Dashboard Preview
 
-<!-- Add your dashboard screenshots to a /screenshots folder and update the paths below.
-     A recruiter will NOT open your .pbix — these images are what sells the project. -->
-
-![Executive Summary]"E:\git project\customer-purchase-analysis\Power BI\Screenshot\Page_01 - Executive Summary.png"
+![Executive Summary]("E:\git project\customer-purchase-analysis\Power BI\Screenshot\Page_01 - Executive Summary.png")
 ![RFM Segments]"E:\git project\customer-purchase-analysis\Power BI\Screenshot\Page_02 - Customer Segments — RFM Analysis.png"
 ![Cohort Retention]"E:\git project\customer-purchase-analysis\Power BI\Screenshot\Page_03 - Cohort Retention Analysis.png"
 ![Customer Lifetime Value]"E:\git project\customer-purchase-analysis\Power BI\Screenshot\Page_04 - Customer Lifetime Value.png"
