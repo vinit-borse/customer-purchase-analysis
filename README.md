@@ -12,10 +12,10 @@
 ## 📊 Dashboard Preview
 
 ![Executive Summary](Power%20BI/Screenshot/Page_01%20-%20Executive%20Summary.png)
-![RFM Segments]"E:\git project\customer-purchase-analysis\Power BI\Screenshot\Page_02 - Customer Segments — RFM Analysis.png"
-![Cohort Retention]"E:\git project\customer-purchase-analysis\Power BI\Screenshot\Page_03 - Cohort Retention Analysis.png"
-![Customer Lifetime Value]"E:\git project\customer-purchase-analysis\Power BI\Screenshot\Page_04 - Customer Lifetime Value.png"
-![Churn & At-Risk Analysis]"E:\git project\customer-purchase-analysis\Power BI\Screenshot\Page_05 - Churn & At-Risk Analysis.png"
+![RFM Segments](Power%20BI/Screenshot/Page_02%20-%20Customer%20Segments%20%E2%80%94%20RFM%20Analysis.png)
+![Cohort Retention](Power%20BI/Screenshot/Page_03%20-%20Cohort%20Retention%20Analysis.png)
+![Customer Lifetime Value](Power%20BI/Screenshot/Page_04%20-%20Customer%20Lifetime%20Value.png)
+![Churn & At-Risk Analysis](Power%20BI/Screenshot/Page_05%20-%20Churn%20%26%20At-Risk%20Analysis.png)
 
 ---
 
